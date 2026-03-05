@@ -21,7 +21,7 @@ Recent Mobile Solutions Development graduate from **Conestoga College** (April 2
 ## 📂 Featured Projects
 
 ### ⏱️ Stopwatch App (Android Wear)
-- A fully functional stopwatch application built with Java
+- A fully functional workout application built with Java
 - Features: Start, pause, reset, lap timing functionality
 - Clean, intuitive Material Design UI
 - [View Code](./app)
