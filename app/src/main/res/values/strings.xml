@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">DKWorkout</string>
+    <string name="enter_weight">Enter Weight (kg)</string>
+    <string name="enter_workouttype">Enter Workout Type</string>
+    <string name="start_timer">Start Timer</string>
+    <string name="stop_timer">Stop Timer</string>
+    <string name="initial_time">00:00:00</string>
+    <string name="cycling">Cycling</string>
+    <string name="walking">Walking</string>
+    <string name="running">Running</string>
+
+    <string-array name="workout_types">
+        <item>@string/cycling</item>
+        <item>@string/walking</item>
+        <item>@string/running</item>
+    </string-array>
+    <string name="error_empty_workout">Please enter a workout type</string>
+    <string name="error_invalid_workout">Invalid workout type. Use Cycling, Walking, or Running</string>
+    <string name="error_empty_weight">Please enter your weight</string>
+    <string name="error_invalid_weight">Please enter a valid weight</string>
+    <string name="workout_saved">Workout saved!</string>
+    <string name="no_workouts">No workouts recorded yet</string>
+    <string name="cal_unit">Cal</string>
+    <string name="min_unit">min</string>
+</resources>
